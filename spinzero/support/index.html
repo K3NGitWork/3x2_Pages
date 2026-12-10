@@ -98,7 +98,16 @@ ui:
     <li><b>“TOKEN REJECTED”</b>: Home Assistant didn’t accept the token. Put a new one in the config and press <b>Ctrl+R</b>.</li>
     <li><b>“CONFIG ERROR”</b>: something in <code>~/.config/SpinZero/config.yaml</code> isn’t right. The screen names the field; fix it and start SpinZero again.</li>
   </ul></section>
-  <section class="w-section"><div class="w-card w-callout"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#mail"/></svg></span><div><h3 class="w-h3">Still stuck?</h3><p>Write to <a href="mailto:hello3x2@outlook.de">hello3x2@outlook.de</a> with your SpinZero version and what the screen shows. The log is in <code>~/.local/state/SpinZero/spinzero.log</code>; leave your Home Assistant token out of anything you send.</p></div></div></section>
+  <section class="w-section" id="log"><h2 class="w-h2">Log file</h2>
+  <p>SpinZero writes what it does, and any problem it runs into, to a log on the CardputerZero:</p>
+  <pre class="w-pre">~/.local/state/SpinZero/spinzero.log</pre>
+  <ul class="w-list">
+    <li><b>Read the end of it</b> over SSH with <code>tail -n 50 ~/.local/state/SpinZero/spinzero.log</code>.</li>
+    <li><b>More detail:</b> set <code>level: DEBUG</code> under <code>logging</code> in the settings file and start SpinZero again.</li>
+    <li><b>Watch it live:</b> run <code>spinzero --log-level DEBUG</code> over SSH. <b>Ctrl+C</b> stops it and gives the screen back.</li>
+    <li><b>Somewhere else:</b> <code>file</code> under <code>logging</code> sets another place.</li>
+  </ul>
+  <p>Before you share it, check it for addresses and names you want to keep private.</p></section>
 </main>
 <footer class="w-footer"><div class="w-frame"><div class="w-footer__top"><div><a class="w-footer__home" href="../../spinzero/" title="SpinZero home"><span class="w-appicon"></span>SpinZero</a><p class="w-footer__tag">Music Assistant speaker and Home Assistant remote. For the CardputerZero.</p></div><div class="w-footer__col"><h4>SpinZero</h4><a href="../../spinzero/">Overview</a><a href="../../spinzero/support/" aria-current="page">Support</a><a href="../../spinzero/release-notes/">Release Notes</a><a href="../../spinzero/privacy/">Privacy Policy</a><a href="../../spinzero/licenses/">Licenses</a></div><div class="w-footer__col"><h4>Get SpinZero</h4><a href="../../spinzero/support/#install">Install</a><a href="../../spinzero/release-notes/">All versions</a></div><div class="w-footer__col"><h4>3x2 Studio</h4><a href="../../">Studio home</a><a href="../../unfold/">Unfold</a><a href="../../encode/">Encode</a><a href="https://ko-fi.com/3x2studio">Buy Me a Coffee</a><a href="mailto:hello3x2@outlook.de">Contact</a></div></div><div class="w-footer__copy">© 2026 3x2 Studio · Sebastian Dietrich</div></div></footer>
 </body>
