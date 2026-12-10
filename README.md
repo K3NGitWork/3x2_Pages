@@ -15,10 +15,17 @@ Public web pages for 3x2 Studio's apps, served with GitHub Pages.
 | `/encode/release-notes/` | Encode release notes (Mac) |
 | `/encode/privacy/` | Encode privacy policy |
 | `/encode/licenses/` | Encode's libraries, their licenses and the GPL source download |
+| `/spinzero/` | SpinZero overview (M5Stack CardputerZero) |
+| `/spinzero/support/` | SpinZero install, settings (`config.yaml`) and FAQ |
+| `/spinzero/release-notes/` | SpinZero release notes |
+| `/spinzero/privacy/` | SpinZero privacy policy |
+| `/spinzero/licenses/` | SpinZero's libraries and typefaces, and their licenses |
 
 Plain HTML and one stylesheet (`assets/style.css`, light and dark mode); no build step. The look
 follows the Unfold Web design system; Encode's pages add `class="theme-encode"` on `<html>`, which
-swaps the accent and icon colors (Encode Web design system, in the Encode repo's `docs/web-design/`); icons are Material Symbols Rounded (Apache 2.0) in
+swaps the accent and icon colors (Encode Web design system, in the Encode repo's `docs/web-design/`); SpinZero's pages add
+`class="theme-spinzero"` the same way (SpinZero Web design system 3.0.1: orange accent, the CardputerZero DeviceMock and
+the 320 × 170 screenshots in `spinzero/img/`, copied from the SpinZero repo's `docs/screenshots/`); icons are Material Symbols Rounded (Apache 2.0) in
 `assets/icons.svg`. Sources of the texts: `design/appstore_brief/` in the Unfold repository.
 
 **Release notes:** `unfold/release-notes/releases.json` is the list; `tools/release-notes.py`
