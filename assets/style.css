@@ -496,3 +496,174 @@ b, strong { font-weight: 600; }
   .w-shrink .w-arrow { transform: rotate(90deg); justify-self: center; }
   .w-kept { grid-template-columns: 1fr 1fr; }
 }
+
+/* ===== SpinZero (SpinZero Web 3.0.1) ===================================================
+   Additive only: everything below applies to pages with <html class="theme-spinzero"> or to
+   classes no Unfold or Encode page uses, so their pages render exactly as before. */
+.theme-spinzero {
+  --accent: #b83e00;
+  --accent-soft: rgba(184, 62, 0, 0.14);
+  --accent-wash: rgba(184, 62, 0, 0.10);
+  --on-accent: #ffffff;
+  --lens-label: #b83e00;
+  --icon-ground: #0e0e0e;
+  --icon-record: #ededed;
+  --icon-groove: #3a3a3a;
+  --icon-label: #ff5a00;
+  /* The device screen: the same in both themes */
+  --screen-ground: #0e0e0e;
+  --screen-ink: #ededed;
+  --screen-ink-dim: #8c8c8c;
+  --screen-line: #3a3a3a;
+  --screen-error: #ff4560;
+  --key-blue: #5b7fff;
+  --key-orange: #ff5a00;
+  --key-green: #2fd47f;
+  /* DeviceMock: the gray CardputerZero (C154) in light mode */
+  --device-plate: #e2e2e4;
+  --device-plate-hi: #ededef;
+  --device-plate-lo: #cfcfd3;
+  --device-shell: #5b5d62;
+  --device-internals: rgba(0, 0, 0, 0);
+  --device-bezel: #0b0b0d;
+  --device-label: #fafafa;
+  --device-key: #2a2a2e;
+  --device-key-rim: rgba(0, 0, 0, 0);
+  --device-key-ink: #1e1e20;
+  --device-legend-f: #e0601a;
+  --device-switch: #e2412e;
+  --device-chip-sym: #2f6fdb;
+  --device-chip-shift: #b02aa0;
+  --device-chip-fn: #f06a1e;
+  --device-chip-ctrl: #f2c230;
+  --device-chip-alt: #35a853;
+  --radius-screen: 6px;
+  --shadow-device: 0 24px 56px rgba(0, 0, 0, 0.22), 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  .theme-spinzero {
+    --accent: #ff5a00;
+    --accent-soft: rgba(255, 90, 0, 0.18);
+    --accent-wash: rgba(255, 90, 0, 0.12);
+    --on-accent: #0e0e0e;
+    --lens-label: #f5f5f7;
+    /* DeviceMock: the black-transparent CardputerZero (C154-B) in dark mode */
+    --device-plate: #1c1c20;
+    --device-plate-hi: #2a2a30;
+    --device-plate-lo: #101013;
+    --device-shell: #0a0a0c;
+    --device-internals: rgba(150, 170, 160, 0.07);
+    --device-bezel: #050506;
+    --device-label: #2c2c31;
+    --device-key: #0e0e10;
+    --device-key-rim: rgba(255, 255, 255, 0.10);
+    --device-key-ink: #ececf0;
+    --device-legend-f: #ff7a33;
+    --shadow-device: 0 24px 56px rgba(0, 0, 0, 0.7), 0 0 0 0.5px rgba(255, 255, 255, 0.10);
+  }
+}
+
+/* SpinZero's icon: one version for both themes, on SpinZero's pages and on its card on the studio home.
+   On the black dark page a hairline keeps its edge. */
+.theme-spinzero .w-appicon, .w-appicon.w-appicon--spinzero { background-image: url("spinzero-icon.svg"); }
+.theme-spinzero .w-art { background-image: url("spinzero-art-light.svg"); }
+@media (prefers-color-scheme: dark) {
+  .theme-spinzero .w-appicon, .w-appicon.w-appicon--spinzero { background-image: url("spinzero-icon.svg"); box-shadow: inset 0 0 0 1px var(--line); }
+  .theme-spinzero .w-hero .w-appicon { box-shadow: inset 0 0 0 1px var(--line), var(--shadow-shot); }
+  .theme-spinzero .w-art { background-image: url("spinzero-art-dark.svg"); }
+}
+
+/* One way to get it: the install button is always primary, on every device */
+.w-get--single .w-get__main { background: var(--accent); color: var(--on-accent); box-shadow: none; }
+.w-get--single .w-get__main:hover { filter: brightness(1.08); }
+
+/* The device screen: 320 x 170 device pixels, shown at --s times. A screenshot is an <img class="w-screen__img">. */
+.w-screen { --s: 2; position: relative; flex: none; width: calc(320px * var(--s)); height: calc(170px * var(--s)); overflow: hidden; background: var(--screen-ground); border-radius: var(--radius-screen); }
+.w-screen__img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+
+/* DeviceMock: the M5Stack CardputerZero's front, drawn from M5Stack's dimension drawing (84.0 x 54.0 mm). 1 screen pixel = 0.1334 mm
+   (42.7 mm / 320), so --s sets the size of everything: at --s: 1 the screen is 320 px wide and the device 630 px. Parts sit at their mm positions. */
+.w-device { --s: 0.85; --mm: calc(var(--s) * 7.494px); margin: 0 0 calc(1.6 * var(--mm)); position: relative; flex: none; display: block; width: calc(84 * var(--mm)); height: calc(54 * var(--mm)); border-radius: calc(2.4 * var(--mm)); background: linear-gradient(180deg, var(--device-plate-hi) 0, var(--device-plate) 30%); box-shadow: 0 calc(1.5 * var(--mm)) 0 var(--device-shell), var(--shadow-device), inset 0 0 0 calc(0.12 * var(--mm)) rgba(0, 0, 0, 0.10); }
+.w-dev__parts { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; background: linear-gradient(90deg, transparent 22%, var(--device-internals) 22% 30%, transparent 30% 70%, var(--device-internals) 70% 76%, transparent 76%), linear-gradient(180deg, transparent 8%, var(--device-internals) 8% 14%, transparent 14% 52%, var(--device-internals) 52% 55%, transparent 55%); }
+.w-dev__parts i { position: absolute; display: block; font-style: normal; }
+.w-device__screen { position: absolute; left: calc(19.9 * var(--mm)); top: calc(1.6 * var(--mm)); width: calc(43.7 * var(--mm)); height: calc(25.0 * var(--mm)); padding: calc(1.2 * var(--mm)) calc(0.5 * var(--mm)); background: var(--device-bezel); border-radius: calc(0.9 * var(--mm)); box-shadow: inset 0 0 0 calc(0.15 * var(--mm)) rgba(255, 255, 255, 0.08); }
+.w-device .w-screen { --s: inherit; border-radius: 0; }
+.w-dev__slot { left: calc(var(--x) * var(--mm)); top: calc(1.4 * var(--mm)); width: calc(1.6 * var(--mm)); height: calc(23.6 * var(--mm)); border-radius: calc(0.6 * var(--mm)); background: var(--device-plate-lo); }
+.w-dev__label { top: calc(1.9 * var(--mm)); height: calc(20.8 * var(--mm)); border-radius: calc(0.8 * var(--mm)); background: var(--device-label); box-shadow: inset 0 0 0 calc(0.12 * var(--mm)) rgba(0, 0, 0, 0.08); }
+.w-dev__label--left { left: calc(1.2 * var(--mm)); width: calc(14.6 * var(--mm)); top: calc(11.6 * var(--mm)); height: calc(10.4 * var(--mm)); }
+.w-dev__label--right { left: calc(68.4 * var(--mm)); width: calc(14.4 * var(--mm)); }
+.w-dev__switch { left: calc(75.4 * var(--mm)); top: calc(3.0 * var(--mm)); width: calc(6.0 * var(--mm)); height: calc(2.6 * var(--mm)); border-radius: calc(1.3 * var(--mm)); background: linear-gradient(90deg, var(--device-switch) 50%, #fff 50%); box-shadow: inset 0 0 0 calc(0.15 * var(--mm)) rgba(0, 0, 0, 0.25); }
+.w-dev__round { left: calc((var(--x) - var(--d) / 2) * var(--mm)); top: calc((var(--y) - var(--d) / 2) * var(--mm)); width: calc(var(--d) * var(--mm)); height: calc(var(--d) * var(--mm)); border-radius: 50%; background: radial-gradient(circle at 50% 35%, #4a4a50, var(--device-key) 70%); box-shadow: 0 0 0 calc(0.35 * var(--mm)) var(--device-plate-lo); }
+.w-dev__strip { left: calc(1.0 * var(--mm)); right: calc(1.0 * var(--mm)); top: calc(var(--y) * var(--mm)); height: calc(2.3 * var(--mm)); border-radius: calc(0.4 * var(--mm)); background: var(--device-label); }
+.w-dev__key { left: calc((var(--x) - 2.45) * var(--mm)); top: calc((var(--y) - 1.4) * var(--mm)); width: calc(4.9 * var(--mm)); height: calc(2.8 * var(--mm)); border-radius: calc(1.4 * var(--mm)); background: radial-gradient(ellipse at 50% 30%, #4a4a50, var(--device-key) 75%); box-shadow: 0 calc(0.25 * var(--mm)) 0 rgba(0, 0, 0, 0.35), 0 0 0 calc(0.12 * var(--mm)) var(--device-key-rim); }
+.w-dev__leg { left: calc((var(--x) - 3.7) * var(--mm)); top: calc((var(--y) - 1.15) * var(--mm)); width: calc(7.4 * var(--mm)); height: calc(2.3 * var(--mm)); display: flex !important; align-items: center; justify-content: center; gap: calc(0.4 * var(--mm)); color: var(--device-key-ink); font-family: var(--font-sans); font-size: calc(1.55 * var(--mm)); line-height: 1; font-weight: 700; white-space: nowrap; }
+.w-dev__leg small { color: var(--device-legend-f); font-size: calc(1.15 * var(--mm)); font-weight: 600; }
+.w-dev__chip { padding: calc(0.25 * var(--mm)) calc(0.6 * var(--mm)); border-radius: calc(0.4 * var(--mm)); color: #fff; font-size: calc(1.3 * var(--mm)); font-weight: 600; }
+.w-dev__chip-sym { background: var(--device-chip-sym); }
+.w-dev__chip-shift { background: var(--device-chip-shift); }
+.w-dev__chip-fn { background: var(--device-chip-fn); }
+.w-dev__chip-ctrl { background: var(--device-chip-ctrl); color: #1e1e20; }
+.w-dev__chip-alt { background: var(--device-chip-alt); }
+/* Pin one shell regardless of the theme: .w-device--gray (C154) or .w-device--black (C154-B, black transparent). */
+.w-device--gray { --device-plate: #e2e2e4; --device-plate-hi: #ededef; --device-plate-lo: #cfcfd3; --device-shell: #5b5d62; --device-internals: rgba(0, 0, 0, 0); --device-bezel: #0b0b0d; --device-label: #fafafa; --device-key: #2a2a2e; --device-key-rim: rgba(0, 0, 0, 0); --device-key-ink: #1e1e20; --device-legend-f: #e0601a; }
+.w-device--black { --device-plate: #1c1c20; --device-plate-hi: #2a2a30; --device-plate-lo: #101013; --device-shell: #0a0a0c; --device-internals: rgba(150, 170, 160, 0.07); --device-bezel: #050506; --device-label: #2c2c31; --device-key: #0e0e10; --device-key-rim: rgba(255, 255, 255, 0.10); --device-key-ink: #ececf0; --device-legend-f: #ff7a33; }
+.w-hero__device { display: flex; align-items: flex-end; justify-content: center; padding-bottom: var(--space-64); }
+.w-hero__shots.w-hero__device { height: auto; }
+
+/* ScreenVisual: two screens side by side, with what each key does */
+.w-screens { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-24); }
+.w-screens figure { margin: 0; display: flex; flex-direction: column; gap: var(--space-12); }
+.w-screens figcaption { font-size: 13px; line-height: 18px; color: var(--text-secondary); }
+.w-screens figcaption b { color: var(--text); }
+.w-screens .w-screen { --s: 1.75; max-width: 100%; height: auto; aspect-ratio: 320 / 170; }
+.w-keymap { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-12) var(--space-24); margin: var(--space-32) 0 0; padding: 0; list-style: none; }
+.w-keymap li { display: flex; align-items: center; gap: var(--space-12); font-size: 17px; line-height: 22px; }
+.w-keycaps { display: inline-flex; gap: 4px; }
+.w-keycap { flex: none; min-width: 34px; height: 30px; padding: 0 8px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; background: var(--screen-ground); color: var(--screen-ink); font-family: var(--font-mono); font-size: 14px; font-weight: 600; box-shadow: inset 0 0 0 1px var(--line-strong), inset 0 -2px 0 var(--k, var(--screen-line)); }
+.w-keycap--blue { --k: var(--key-blue); color: var(--key-blue); }
+.w-keycap--orange { --k: var(--key-orange); color: var(--key-orange); }
+.w-keycap--green { --k: var(--key-green); color: var(--key-green); }
+.w-keycap--white { --k: var(--screen-ink); }
+
+/* FAQ on SpinZero's pages: the full content column, questions in subheading size; answers keep the prose measure. */
+.theme-spinzero .w-faq summary { padding: 22px 28px; font-size: 20px; line-height: 26px; letter-spacing: -0.2px; }
+.theme-spinzero .w-faq summary .w-sym { font-size: 26px; }
+.theme-spinzero .w-faq__a { padding: 0 28px 24px; }
+.theme-spinzero .w-faq__a p { max-width: var(--width-prose); }
+
+/* Code blocks in the install steps; the step body may shrink so a long command scrolls inside its block */
+.theme-spinzero .w-step__body { min-width: 0; }
+.theme-spinzero code { overflow-wrap: anywhere; }
+.w-pre { max-width: 100%; margin: 0 0 var(--space-16); padding: var(--space-16) var(--space-20); border-radius: var(--radius-shot); background: var(--surface-alt); color: var(--text); font-family: var(--font-mono); font-size: 14px; line-height: 22px; overflow-x: auto; white-space: pre; }
+
+/* Settings reference on Support: one row per setting, its default beside the name */
+.w-settings { margin: var(--space-12) 0 0; background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); overflow: hidden; }
+.w-settings > div { display: grid; grid-template-columns: 220px 1fr; gap: var(--space-16); padding: 14px var(--space-24); }
+.w-settings > div + div { border-top: 0.5px solid var(--line); }
+.w-settings dt { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; margin: 0; }
+.w-settings dd { margin: 0; font-size: 15px; line-height: 22px; color: var(--text-secondary); }
+.w-settings__default { font-size: 13px; line-height: 18px; color: var(--text-secondary); font-family: var(--font-mono); overflow-wrap: anywhere; }
+
+@media (max-width: 1300px) {
+  .w-screens .w-screen { --s: 1.5; }
+  .w-hero__device .w-device { --s: 0.75; }
+}
+@media (max-width: 1100px) {
+  .w-hero__device .w-device { --s: 0.65; }
+  .w-screens { grid-template-columns: 1fr; justify-items: start; }
+  .w-screens .w-screen { --s: 1.75; }
+}
+@media (max-width: 1000px) {
+  .w-hero__device .w-device { --s: 0.5; }
+}
+@media (max-width: 760px) {
+  .w-screens .w-screen { --s: 1; }
+  .w-hero__device { padding-bottom: var(--space-32); }
+  .w-hero__device .w-device { --s: 0.52; }
+  .theme-spinzero .w-hero .w-art { bottom: -130px; }
+  .w-keymap { grid-template-columns: 1fr; }
+  .theme-spinzero .w-faq summary { padding: 16px var(--space-20); font-size: 17px; line-height: 24px; letter-spacing: 0; }
+  .theme-spinzero .w-faq summary .w-sym { font-size: 22px; }
+  .theme-spinzero .w-faq__a { padding: 0 var(--space-20) var(--space-16); }
+  .w-settings > div { grid-template-columns: 1fr; gap: var(--space-4); padding: 12px var(--space-20); }
+}
