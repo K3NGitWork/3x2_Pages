@@ -29,7 +29,7 @@
   <p style="margin-top:24px">SpinZero is made by 3x2 Studio (K3NGitWork). This policy covers SpinZero for the M5Stack CardputerZero.</p>
   <section class="w-section"><h2 class="w-h2">What SpinZero works with, and where it stays</h2><ul class="w-list">
     <li><b>Music.</b> Music Assistant streams the music, the track details and the cover to SpinZero over your network. SpinZero plays them and keeps nothing.</li>
-    <li><b>Your players and groups, library and queues.</b> SpinZero shows what Music Assistant tells it about your players and groups, your library and your services, and sends your key presses back to it. It doesn’t store any of it.</li>
+    <li><b>Your players, library and queues.</b> SpinZero shows what Music Assistant tells it about your players, your library and your services, and sends your key presses back to it. It doesn’t store any of it.</li>
     <li><b>Sign-in.</b> When you sign in to Music Assistant on the device, SpinZero sends your username and password to your Music Assistant only, gets a token back and keeps just that token, in <code>~/.local/state/SpinZero/music_assistant.json</code>. Your password is never saved, unless you write it into the settings file yourself.</li>
     <li><b>Pins and settings.</b> Your pins are kept in <code>~/.local/state/SpinZero/pins.json</code>, your settings in <code>~/.config/SpinZero/config.yaml</code>, readable only by you. The pairing with Music Assistant is stored on the device too.</li>
     <li><b>Log.</b> SpinZero writes a log to <code>~/.local/state/SpinZero/spinzero.log</code> on the device, to help when something goes wrong. It stays there unless you send it to someone.</li>
