@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="theme-musicplayers">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MusicPlayers – DIY Music Assistant Speakers with a Knob and Display</title>
+<meta name="description" content="Build your own Music Assistant speakers: small ESP32-S3 players with a knob and a display that play in sync, over the headphone jack or Bluetooth. Install from the browser.">
+<link rel="canonical" href="https://k3ngitwork.github.io/3x2_Pages/musicplayers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3x2 Studio">
+<meta property="og:title" content="MusicPlayers – DIY Music Assistant Speakers with a Knob and Display">
+<meta property="og:description" content="Build your own Music Assistant speakers: small ESP32-S3 players with a knob and a display that play in sync, over the headphone jack or Bluetooth. Install from the browser.">
+<meta property="og:url" content="https://k3ngitwork.github.io/3x2_Pages/musicplayers/">
+<meta property="og:image" content="https://k3ngitwork.github.io/3x2_Pages/assets/musicplayers-icon.png">
+<meta property="og:image:alt" content="The MusicPlayers icon: a small player with a green screen and a knob, on black.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/musicplayers-icon.png">
+<link rel="apple-touch-icon" href="../assets/musicplayers-icon.png">
+</head>
+<body>
+<div class="w-navwrap"><header class="w-nav w-glass"><a class="w-brand" href="../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><nav class="w-nav__links" aria-label="Site"><a href="../musicplayers/build/">Build Guide</a><a href="../musicplayers/support/">Support</a><a href="../musicplayers/release-notes/">Release Notes</a><a class="w-btn w-btn--primary w-btn--small" href="../musicplayers/install/">Install</a><details class="w-menu"><summary aria-label="Menu"><span class="w-menu__open"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#menu"/></svg></span><span class="w-menu__close"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></span></summary><nav class="w-menu__panel w-glass" aria-label="Menu"><a class="w-lens" aria-current="page" href="../musicplayers/">Overview<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/install/">Install<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/build/">Build Guide<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/support/">Support<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/release-notes/">Release Notes<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/privacy/">Privacy Policy<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a><a href="../musicplayers/licenses/">Licenses<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a></nav></details></nav></header></div>
+<section class="w-hero">
+<div class="w-art" aria-hidden="true"></div>
+<div class="w-page">
+<div class="w-hero__grid">
+  <div class="w-hero__text">
+    <span class="w-appicon"></span>
+    <h1 class="w-display">MusicPlayers</h1>
+    <p class="w-lead">Build your own Music Assistant speakers. Small players with a knob and a display that keep every room in sync, over the headphone jack or Bluetooth.</p>
+    <div class="w-buttons w-get w-get--single"><a class="w-btn w-get__main" href="install/"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg>Install in the browser</a><a class="w-btn w-btn--secondary" href="build/"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#description"/></svg>Build Guide</a></div>
+    <p class="w-small w-hero__note">Version 0.1.0, the first one. For three ESP32-S3 boards. Needs Music Assistant on your network.</p>
+  </div>
+  <div class="w-hero__shots w-hero__player">
+    <figure class="w-player" role="img" aria-label="Drawing of a player: the display shows Gymnopédie No. 1 by Erik Satie in the kitchen, with a knob below it."><img class="w-player__screen" src="img/now-playing.png" width="240" height="240" alt=""><span class="w-player__knob" aria-hidden="true"></span></figure>
+  </div>
+</div>
+</div>
+</section>
+<main>
+<div class="w-page">
+<div class="w-facts"><div class="w-fact"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#speaker_group"/></svg></span>Plays in sync with your other rooms</div><div class="w-fact"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#headphones"/></svg></span>Headphone jack and Bluetooth</div><div class="w-fact"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#lan"/></svg></span>Works with your own server</div><div class="w-fact"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#settings"/></svg></span>About 23 euros in parts</div></div>
+</div>
+<section class="w-section" id="boards">
+<div class="w-page">
+  <span class="w-eyebrow">Version 0.1.0</span>
+  <h2 class="w-title">Three boards, one player</h2>
+  <p class="w-lead w-measure" style="margin-bottom:32px">Every player does the same, whichever board is inside. Install it from the browser, or download the files.</p>
+  <div class="w-features w-boards"><div class="w-card w-board" id="stamp-s3-mini"><h3 class="w-board__name">Stamp-S3 Mini<span class="w-latest">Recommended</span></h3><p>The one to pick. Small, external antenna, plenty of memory.</p><dl class="w-board__facts"><div><dt>Chip or maker</dt><dd>M5Stack</dd></div><div><dt>Flash / PSRAM</dt><dd>8 MB / 8 MB</dd></div><div><dt>Antenna</dt><dd>Socket (IPEX)</dd></div><div><dt>Size</dt><dd>19 × 18 mm</dd></div></dl><a class="w-btn w-btn--primary" href="install/#stamp-s3-mini"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg>Install in the browser</a><p class="w-board__files"><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-stamp-s3-mini.factory.bin" download>Full firmware</a><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-stamp-s3-mini.ota.bin" download>Update file</a></p></div><div class="w-card w-board" id="devkitc"><h3 class="w-board__name">DevKitC</h3><p>The easiest to start with on a breadboard. Good reception, but large.</p><dl class="w-board__facts"><div><dt>Chip or maker</dt><dd>ESP32-S3 N16R8</dd></div><div><dt>Flash / PSRAM</dt><dd>16 MB / 8 MB</dd></div><div><dt>Antenna</dt><dd>Socket (IPEX)</dd></div><div><dt>Size</dt><dd>63 × 28 mm</dd></div></dl><a class="w-btn w-btn--primary" href="install/#devkitc"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg>Install in the browser</a><p class="w-board__files"><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-devkitc.factory.bin" download>Full firmware</a><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-devkitc.ota.bin" download>Update file</a></p></div><div class="w-card w-board" id="super-mini"><h3 class="w-board__name">Super Mini</h3><p>The cheapest. Works, with the least memory and the weakest Wi-Fi.</p><dl class="w-board__facts"><div><dt>Chip or maker</dt><dd>ESP32-S3FH4R2</dd></div><div><dt>Flash / PSRAM</dt><dd>4 MB / 2 MB</dd></div><div><dt>Antenna</dt><dd>On the board</dd></div><div><dt>Size</dt><dd>23 × 18 mm</dd></div></dl><a class="w-btn w-btn--primary" href="install/#super-mini"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg>Install in the browser</a><p class="w-board__files"><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-super-mini.factory.bin" download>Full firmware</a><a href="../musicplayers/firmware/0.1.0/musicplayers-0.1.0-super-mini.ota.bin" download>Update file</a></p></div></div>
+  <p class="w-small" style="margin-top:24px"><b>Full firmware</b> is for a new board, over USB. <b>Update file</b> is for a player that already runs MusicPlayers: choose it on the player’s own page. <a class="w-more" href="release-notes/">What’s new<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a></p>
+</div>
+</section>
+<section class="w-section">
+<div class="w-page">
+  <span class="w-eyebrow">On the display</span>
+  <h2 class="w-title">Readable from the sofa</h2>
+  <p class="w-lead w-measure" style="margin-bottom:32px">Each color means one thing: orange is music, green is volume, blue is Bluetooth and red is a problem.</p>
+  <div class="w-tiles"><figure><img class="w-tile__img" src="../musicplayers/img/now-playing.png" width="240" height="240" alt="Now playing: Gymnopédie No. 1 by Erik Satie in the kitchen, with a progress bar"><figcaption><b>Now playing.</b> Title, artist and progress, readable from across the room.</figcaption></figure><figure><img class="w-tile__img" src="../musicplayers/img/volume.png" width="240" height="240" alt="Volume 42 on green"><figcaption><b>Volume.</b> Turn the knob. The number fills the screen.</figcaption></figure><figure><img class="w-tile__img" src="../musicplayers/img/paused.png" width="240" height="240" alt="A large pause sign on orange"><figcaption><b>Paused.</b> The display turns itself off after 10 seconds.</figcaption></figure><figure><img class="w-tile__img" src="../musicplayers/img/pairing.png" width="240" height="240" alt="The Bluetooth sign and the word PAIRING"><figcaption><b>Pairing.</b> Hold the knob for 2 seconds to pair a Bluetooth speaker.</figcaption></figure><figure><img class="w-tile__img" src="../musicplayers/img/connected.png" width="240" height="240" alt="A check mark on blue and the word CONNECTED"><figcaption><b>Connected.</b> The speaker is ready.</figcaption></figure><figure><img class="w-tile__img" src="../musicplayers/img/no-server.png" width="240" height="240" alt="A red exclamation mark and the words NO SERVER"><figcaption><b>No server.</b> Problems are red, and go away by themselves.</figcaption></figure></div>
+  <ul class="w-keymap"><li><span class="w-keycaps"><span class="w-keycap w-keycap--green">Turn</span></span>Volume of this player</li><li><span class="w-keycaps"><span class="w-keycap w-keycap--orange">Press</span></span>Play and pause</li><li><span class="w-keycaps"><span class="w-keycap w-keycap--orange">Press twice</span></span>Next track</li><li><span class="w-keycaps"><span class="w-keycap w-keycap--blue">Hold 2 s</span></span>Pair a Bluetooth speaker</li></ul>
+</div>
+</section>
+<section class="w-section">
+<div class="w-page">
+  <h2 class="w-h2" style="margin-bottom:32px">And the details</h2>
+  <div class="w-features"><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#speaker_group"/></svg></span><h3 class="w-h3">In sync with every room</h3><p>Music Assistant groups the players over Sendspin. Each one has its own delay setting to line it up.</p></div><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#headphones"/></svg></span><h3 class="w-h3">Headphone jack or Bluetooth</h3><p>Plug a speaker or an amplifier into the 3.5 mm jack, or send the music on to a Bluetooth speaker.</p></div><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#tune"/></svg></span><h3 class="w-h3">One knob for everything</h3><p>Turn for volume, press for play and pause, press twice for the next track, hold to pair a speaker.</p></div><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#wifi"/></svg></span><h3 class="w-h3">Set up in the browser</h3><p>Install over USB, pick your Wi-Fi, done. Each player has its own settings page in your network.</p></div><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#home"/></svg></span><h3 class="w-h3">Works with Home Assistant</h3><p>Home Assistant finds each player by itself, for announcements and automations. You don’t need it to play music.</p></div><div class="w-card w-feature"><span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#verified_user"/></svg></span><h3 class="w-h3">Your home stays yours</h3><p>No account, no cloud, nothing counted. The Wi-Fi password goes from your browser straight into the player.</p></div></div>
+</div>
+</section>
+<section class="w-section">
+<div class="w-page">
+  <h2 class="w-h2" style="margin-bottom:32px">Questions</h2>
+  <div class="w-faq"><details open><summary><span>What do I need?</span><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>One of the three boards, a PCM5102A sound board, a 1.54&quot; display, a knob and, for Bluetooth, a KCX_BT_EMITTER. The parts for one player cost about 22 to 24 euros. The <a href="build/">Build Guide</a> has the list and the wiring.</p></div></details><details><summary><span>Do I need Music Assistant?</span><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Yes. A player is a speaker for Music Assistant: it joins as a Sendspin player and plays what Music Assistant sends, Spotify and your own files included. You need Music Assistant 2.11.0b4 or newer on the same network.</p></div></details><details><summary><span>Which board should I pick?</span><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>The Stamp-S3 Mini, unless you already have one of the others. All three do the same. The Super Mini has the weakest Wi-Fi and shows no Cyrillic or Greek letters.</p></div></details><details><summary><span>Is it finished?</span><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>No, 0.1.0 is the first version. The firmware is built and its screens and knob were tested in a simulator, but not yet on a finished player. Please expect rough edges.</p></div></details></div>
+  <p class="w-faqmore"><a class="w-more" href="support/">More answers in Support<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a></p>
+</div>
+</section>
+<section class="w-section">
+<div class="w-page">
+  <div class="w-two">
+    <div class="w-card">
+      <h2 class="w-h2">Get MusicPlayers</h2>
+      <p>Connect a board to your computer with USB-C and install from Chrome or Edge. Your Wi-Fi is set up in the same window.</p>
+      <div class="w-buttons w-get w-get--single"><a class="w-btn w-get__main" href="install/"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg>Install in the browser</a><a class="w-btn w-btn--secondary" href="#boards"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#download"/></svg>Download files</a></div>
+      <p class="w-small" style="margin:16px 0 0">Version 0.1.0. <a class="w-more" href="release-notes/">All versions<svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#chevron_right"/></svg></a></p>
+    </div>
+    <div class="w-card w-callout">
+      <span class="w-badge"><svg class="w-sym" aria-hidden="true"><use href="../assets/icons.svg#coffee"/></svg></span>
+      <div>
+        <h3 class="w-h3">Buy me a coffee</h3>
+        <p>MusicPlayers has no ads and no account with us. If one plays your music well, you can buy me a coffee.</p>
+        <a class="w-btn w-btn--secondary" href="https://ko-fi.com/3x2studio" title="Support me on ko-fi.com"><img src="../assets/kofi-cup.png" alt="" width="22" height="18">Buy Me a Coffee on Ko-fi</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+</main>
+<footer class="w-footer"><div class="w-frame"><div class="w-footer__top"><div><a class="w-footer__home" href="../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><p class="w-footer__tag">DIY Music Assistant speakers with a knob and a small display. For three ESP32-S3 boards.</p></div><div class="w-footer__col"><h4>MusicPlayers</h4><a href="../musicplayers/" aria-current="page">Overview</a><a href="../musicplayers/install/">Install</a><a href="../musicplayers/build/">Build Guide</a><a href="../musicplayers/support/">Support</a><a href="../musicplayers/release-notes/">Release Notes</a><a href="../musicplayers/privacy/">Privacy Policy</a><a href="../musicplayers/licenses/">Licenses</a></div><div class="w-footer__col"><h4>Get MusicPlayers</h4><a href="../musicplayers/install/">Install in the browser</a><a href="../musicplayers/#boards">Download files</a><a href="../musicplayers/release-notes/">All versions</a></div><div class="w-footer__col"><h4>3x2 Studio</h4><a href="../">Studio home</a><a href="../unfold/">Unfold</a><a href="../encode/">Encode</a><a href="../spinzero/">SpinZero</a><a href="https://ko-fi.com/3x2studio">Buy Me a Coffee</a><a href="mailto:hello3x2@outlook.de">Contact</a></div></div><div class="w-footer__copy">© 2026 3x2 Studio · K3NGitWork</div></div></footer>
+</body>
+</html>

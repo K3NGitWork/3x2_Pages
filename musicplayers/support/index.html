@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="theme-musicplayers">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MusicPlayers Support</title>
+<meta name="description" content="Help for the MusicPlayers: knob, display messages, sound, delay, updates and Wi-Fi.">
+<link rel="canonical" href="https://k3ngitwork.github.io/3x2_Pages/musicplayers/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3x2 Studio">
+<meta property="og:title" content="MusicPlayers Support">
+<meta property="og:description" content="Help for the MusicPlayers: knob, display messages, sound, delay, updates and Wi-Fi.">
+<meta property="og:url" content="https://k3ngitwork.github.io/3x2_Pages/musicplayers/support/">
+<meta property="og:image" content="https://k3ngitwork.github.io/3x2_Pages/assets/musicplayers-icon.png">
+<meta property="og:image:alt" content="The MusicPlayers icon: a small player with a green screen and a knob, on black.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/musicplayers-icon.png">
+<link rel="apple-touch-icon" href="../../assets/musicplayers-icon.png">
+</head>
+<body>
+<div class="w-navwrap"><header class="w-nav w-glass"><a class="w-brand" href="../../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><nav class="w-nav__links" aria-label="Site"><a href="../../musicplayers/build/">Build Guide</a><a class="w-lens" aria-current="page" href="../../musicplayers/support/">Support</a><a href="../../musicplayers/release-notes/">Release Notes</a><a class="w-btn w-btn--primary w-btn--small" href="../../musicplayers/install/">Install</a><details class="w-menu"><summary aria-label="Menu"><span class="w-menu__open"><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#menu"/></svg></span><span class="w-menu__close"><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#close"/></svg></span></summary><nav class="w-menu__panel w-glass" aria-label="Menu"><a href="../../musicplayers/">Overview<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/install/">Install<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/build/">Build Guide<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a class="w-lens" aria-current="page" href="../../musicplayers/support/">Support<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/release-notes/">Release Notes<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/privacy/">Privacy Policy<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/licenses/">Licenses<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a></nav></details></nav></header></div>
+<main class="w-prose" style="padding-top:64px">
+  <h1 class="w-title">Support</h1>
+  <p class="w-lead w-measure">What the knob and the display do, and answers to most questions. New here? Start with the <a href="../build/">Build Guide</a>, then <a href="../install/">Install</a>.</p>
+  <section class="w-section" id="knob" style="padding-top:32px"><h2 class="w-h2">Knob</h2>
+  <ul class="w-list">
+    <li><b>Turn:</b> the volume of this player, 2 % per click. It works while the display is off, too.</li>
+    <li><b>Press:</b> play or pause, for the whole group.</li>
+    <li><b>Press twice:</b> next track, for the whole group.</li>
+    <li><b>Hold for 2 seconds:</b> pair a Bluetooth speaker. Let go earlier and nothing happens. Press once to cancel pairing.</li>
+  </ul></section>
+  <section class="w-section" id="messages"><h2 class="w-h2">On the display</h2>
+  <ul class="w-list">
+    <li><b>“SET UP · ON YOUR PC”</b>: the player has no Wi-Fi yet. <a href="../install/">Install</a> shows how to add it.</li>
+    <li><b>“CONNECTING”</b>: it is joining your Wi-Fi and looking for Music Assistant.</li>
+    <li><b>“NO WI-FI”</b>: it couldn’t join for 30 seconds, or lost the Wi-Fi. It keeps trying.</li>
+    <li><b>“NO SERVER”</b>: the Wi-Fi works, but Music Assistant doesn’t answer. Check that it runs and that the Sendspin provider is on.</li>
+    <li><b>“NOTHING PLAYING”</b>: all is well, the queue is empty.</li>
+    <li><b>“NO SPEAKER”</b>: no Bluetooth speaker was found within a minute. Put the speaker into pairing mode and hold the knob again.</li>
+    <li><b>“NO TITLE”</b>: the stream doesn’t say what it plays, as some radio stations do.</li>
+  </ul></section>
+  <section class="w-section" id="faq"><h2 class="w-h2">Frequently asked questions</h2>
+  <div class="w-faq"><details open><summary><span>There is no sound</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Check the solder bridges on the back of the sound board: H3L must be on high, or it stays silent. Then check that the volume isn’t at 0 and that LCK, BCK and DIN are on GPIO 4, 5 and 6.</p></div></details><details><summary><span>A room is early or late</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Set the player’s delay in Music Assistant. Bluetooth adds about 250 to 300 ms, the headphone jack almost none.</p></div></details><details><summary><span>The volume goes the wrong way</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Open the player’s own page and turn on <b>Reverse the knob</b>.</p></div></details><details><summary><span>Black shows as white on the display</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Displays differ. Open the player’s own page and turn on <b>Swap black and white</b>.</p></div></details><details><summary><span>Orange shows as blue on the display</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Your display has red and blue the other way round. That can’t be changed on the page yet. Please <a href="mailto:hello3x2@outlook.de">write to us</a> with the name of the display.</p></div></details><details><summary><span>How do I open the player’s page?</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Its address is <code>http://musicplayer-xxxxxx.local</code>, where the last part is different for each player. Your router and Home Assistant show it as well.</p></div></details><details><summary><span>How do I update?</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Download the <a href="../#boards">update file</a> for your board and choose it on the player’s page. Take the file for the right board: another one won’t start properly.</p></div></details><details><summary><span>The music drops out</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Look at <b>Wi-Fi Signal</b> on the player’s page. Better than −60 dBm is great, −60 to −70 is fine, and below −75 you can expect dropouts. Move the player or its antenna, or use a board with an antenna socket.</p></div></details><details><summary><span>Titles in Japanese or Chinese show boxes</span><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#expand_more"/></svg></summary><div class="w-faq__a"><p>Their letters aren’t in the firmware. Latin letters with accents work on every board, Cyrillic and Greek on the Stamp-S3 Mini and the DevKitC.</p></div></details></div>
+  </section>
+  <section class="w-section"><h2 class="w-h2">Contact</h2><p>Something else? Write to <a href="mailto:hello3x2@outlook.de">hello3x2@outlook.de</a> and say which board and version you have.</p></section>
+</main>
+<footer class="w-footer"><div class="w-frame"><div class="w-footer__top"><div><a class="w-footer__home" href="../../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><p class="w-footer__tag">DIY Music Assistant speakers with a knob and a small display. For three ESP32-S3 boards.</p></div><div class="w-footer__col"><h4>MusicPlayers</h4><a href="../../musicplayers/">Overview</a><a href="../../musicplayers/install/">Install</a><a href="../../musicplayers/build/">Build Guide</a><a href="../../musicplayers/support/" aria-current="page">Support</a><a href="../../musicplayers/release-notes/">Release Notes</a><a href="../../musicplayers/privacy/">Privacy Policy</a><a href="../../musicplayers/licenses/">Licenses</a></div><div class="w-footer__col"><h4>Get MusicPlayers</h4><a href="../../musicplayers/install/">Install in the browser</a><a href="../../musicplayers/#boards">Download files</a><a href="../../musicplayers/release-notes/">All versions</a></div><div class="w-footer__col"><h4>3x2 Studio</h4><a href="../../">Studio home</a><a href="../../unfold/">Unfold</a><a href="../../encode/">Encode</a><a href="../../spinzero/">SpinZero</a><a href="https://ko-fi.com/3x2studio">Buy Me a Coffee</a><a href="mailto:hello3x2@outlook.de">Contact</a></div></div><div class="w-footer__copy">© 2026 3x2 Studio · K3NGitWork</div></div></footer>
+</body>
+</html>

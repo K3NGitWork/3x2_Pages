@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="theme-musicplayers">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MusicPlayers Build Guide</title>
+<meta name="description" content="Parts, wiring and breadboard drawings for the MusicPlayers: Stamp-S3 Mini, DevKitC and Super Mini.">
+<link rel="canonical" href="https://k3ngitwork.github.io/3x2_Pages/musicplayers/build/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3x2 Studio">
+<meta property="og:title" content="MusicPlayers Build Guide">
+<meta property="og:description" content="Parts, wiring and breadboard drawings for the MusicPlayers: Stamp-S3 Mini, DevKitC and Super Mini.">
+<meta property="og:url" content="https://k3ngitwork.github.io/3x2_Pages/musicplayers/build/">
+<meta property="og:image" content="https://k3ngitwork.github.io/3x2_Pages/assets/musicplayers-icon.png">
+<meta property="og:image:alt" content="The MusicPlayers icon: a small player with a green screen and a knob, on black.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/musicplayers-icon.png">
+<link rel="apple-touch-icon" href="../../assets/musicplayers-icon.png">
+</head>
+<body>
+<div class="w-navwrap"><header class="w-nav w-glass"><a class="w-brand" href="../../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><nav class="w-nav__links" aria-label="Site"><a class="w-lens" aria-current="page" href="../../musicplayers/build/">Build Guide</a><a href="../../musicplayers/support/">Support</a><a href="../../musicplayers/release-notes/">Release Notes</a><a class="w-btn w-btn--primary w-btn--small" href="../../musicplayers/install/">Install</a><details class="w-menu"><summary aria-label="Menu"><span class="w-menu__open"><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#menu"/></svg></span><span class="w-menu__close"><svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#close"/></svg></span></summary><nav class="w-menu__panel w-glass" aria-label="Menu"><a href="../../musicplayers/">Overview<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/install/">Install<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a class="w-lens" aria-current="page" href="../../musicplayers/build/">Build Guide<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/support/">Support<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/release-notes/">Release Notes<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/privacy/">Privacy Policy<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a><a href="../../musicplayers/licenses/">Licenses<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a></nav></details></nav></header></div>
+<main class="w-prose" style="padding-top:64px">
+  <h1 class="w-title">Build Guide</h1>
+  <p class="w-lead w-measure">The parts, the wiring and three breadboard drawings. Start on a breadboard: nothing is permanent there, and you can test each part before the next.</p>
+  <section class="w-section" id="parts" style="padding-top:32px"><h2 class="w-h2">Parts for one player</h2>
+  <div class="w-tablewrap"><table class="w-table"><thead><tr><th>Prices in euros</th><th>Stamp-S3 Mini</th><th>DevKitC</th><th>Super Mini</th></tr></thead><tbody><tr><td>ESP32-S3 board</td><td><a href="https://shop.m5stack.com/products/stamps3-mini-dip-with-pin-header">about 7</a></td><td><a href="https://www.amazon.de/dp/B0GYCQ2GBB">7.55</a></td><td><a href="https://www.amazon.de/dp/B0HGF9ZKYZ">5.50</a></td></tr><tr><td><a href="https://www.amazon.de/dp/B0F7LL4S8Z">PCM5102A sound board</a></td><td>3.30</td><td>3.30</td><td>3.30</td></tr><tr><td><a href="https://www.amazon.de/dp/B0H5BDVVHR">1.54&quot; display, ST7789, 240 × 240</a></td><td>7.50</td><td>7.50</td><td>7.50</td></tr><tr><td>KCX_BT_EMITTER, for Bluetooth</td><td>about 3</td><td>about 3</td><td>about 3</td></tr><tr><td>EC11 knob with button</td><td>about 1</td><td>about 1</td><td>about 1</td></tr><tr><td>MP1584EN power converter</td><td>about 1.50</td><td>about 1.50</td><td>about 1.50</td></tr><tr><td><b>Together</b></td><td><b>about 23</b></td><td><b>about 24</b></td><td><b>about 22</b></td></tr></tbody></table></div>
+  <p class="w-small" style="margin-top:12px">December 2026, without shipping. A pack’s price is divided by its pieces, and “about” is an estimate. You also need two 10 kΩ and two 4.7 kΩ resistors, a 100 µF and a 220 µF capacitor, wires and a breadboard with 830 holes.</p></section>
+  <section class="w-section" id="wiring"><h2 class="w-h2">Wiring</h2>
+  <div class="w-tablewrap"><table class="w-table"><thead><tr><th>GPIO numbers</th><th>Stamp-S3 Mini</th><th>DevKitC</th><th>Super Mini</th></tr></thead><tbody><tr><td>Sound board LCK, BCK, DIN</td><td>4, 5, 6</td><td>4, 5, 6</td><td>4, 5, 6</td></tr><tr><td>Display SCL, SDA, RES, DC, BLK</td><td>7, 8, 9, 10, 11</td><td>7, 8, 9, 10, 11</td><td>7, 8, 9, 10, 11</td></tr><tr><td>Knob A, B, button</td><td>12, 13, 14</td><td>12, 13, 14</td><td>1, 2, 12</td></tr><tr><td>Bluetooth CONNECT, LINK</td><td>15, 16</td><td>15, 16</td><td>13, 3</td></tr><tr><td>5 V and 3.3 V</td><td>VUSB, 3V3</td><td>5V, 3V3</td><td>5V, 3V3</td></tr></tbody></table></div>
+  <ul class="w-list" style="margin-top:24px">
+    <li><b>Sound board:</b> on the back, bridge H1L, H2L and H4L to low and H3L to high. On the front, close the SCK bridge. Without H3L on high there is no sound. VIN goes to 3.3 V.</li>
+    <li><b>Display:</b> 3.3 V only, with CS to GND.</li>
+    <li><b>Knob:</b> the middle pin and one leg of the button go to GND.</li>
+    <li><b>Bluetooth power:</b> 5 V, with the 100 µF capacitor right at +5V and PGND. AGND gets its own wire to the supply’s minus.</li>
+    <li><b>Bluetooth sound:</b> on each channel, 10 kΩ in series and 4.7 kΩ to AGND, because the sound board is too loud for it.</li>
+    <li><b>Before you connect CONNECT:</b> measure its voltage to GND. It must be 3.3 V or less, or it can damage the ESP32.</li>
+  </ul></section>
+  <section class="w-section" id="breadboard"><h2 class="w-h2">How a breadboard works</h2>
+  <figure class="w-shot w-drawing"><a href="../img/breadboard-basics.png"><img src="../img/breadboard-basics.png" width="1344" alt="Inside a breadboard, each column of five holes is one connection; the long rails at the top and bottom carry power" loading="lazy"></a></figure>
+  <ul class="w-list" style="margin-top:24px">
+    <li>In the drawings below, the top + rail is 3.3 V and the bottom + rail is 5 V. <b>Never join the two + rails.</b> Both − rails are GND.</li>
+    <li>The order of the pins on the sound board and display differs by seller. Follow the printed labels.</li>
+    <li>Power the breadboard from USB-C only, and measure 5 V on the bottom rail before you connect the Bluetooth module.</li>
+    <li>Build in this order: sound board first and test it, then the display, the knob and last the Bluetooth module.</li>
+  </ul></section>
+  <section class="w-section" id="stamp-s3-mini"><h2 class="w-h2">Stamp-S3 Mini</h2><figure class="w-shot w-drawing"><a href="../img/breadboard-stamp-s3-mini.png"><img src="../img/breadboard-stamp-s3-mini.png" width="1344" alt="Breadboard drawing for the Stamp-S3 Mini player" loading="lazy"></a></figure>
+  <p style="margin-top:24px">Some pads are only 1.27 mm apart. Check the pin map on the <a href="https://docs.m5stack.com/en/products/sku/S018-DIP">M5Stack page</a> before you solder. Leave G3 unused, because it affects how the board starts.</p></section>
+  <section class="w-section" id="devkitc"><h2 class="w-h2">DevKitC</h2><figure class="w-shot w-drawing"><a href="../img/breadboard-devkitc.png"><img src="../img/breadboard-devkitc.png" width="1344" alt="Breadboard drawing for the DevKitC player" loading="lazy"></a></figure>
+  <p style="margin-top:24px">If the bottom rail shows no 5 V, look for a solder jumper marked IN-OUT on the board. Also check that the board uses the antenna socket and not its own antenna. Never use GPIO35, 36 or 37.</p></section>
+  <section class="w-section" id="super-mini"><h2 class="w-h2">Super Mini</h2><figure class="w-shot w-drawing"><a href="../img/breadboard-super-mini.png"><img src="../img/breadboard-super-mini.png" width="1344" alt="Breadboard drawing for the Super Mini player" loading="lazy"></a></figure>
+  <p style="margin-top:24px">GPIO3 affects how the board starts, so check that it still starts with the Bluetooth module connected.</p></section>
+  <section class="w-section" id="power"><h2 class="w-h2">Power in the finished case</h2>
+  <p>Two 5.5 × 2.1 mm sockets are wired in parallel: one for the power supply, one out to the speaker. They also feed the MP1584EN, which gives the ESP32 and the Bluetooth module 5 V. The 220 µF capacitor sits across its output.</p>
+  <ul class="w-list">
+    <li>Set the MP1584EN to 5.0 V before you connect anything to it.</li>
+    <li>The output socket passes on the full voltage of the power supply, so the supply must match the speaker. Check voltage and polarity (plus in the middle) before you plug a speaker in.</li>
+    <li>Never plug in USB-C while the player runs from its power supply.</li>
+  </ul></section>
+  <p class="w-faqmore"><a class="w-more" href="../install/">Next: install the firmware<svg class="w-sym" aria-hidden="true"><use href="../../assets/icons.svg#chevron_right"/></svg></a></p>
+</main>
+<footer class="w-footer"><div class="w-frame"><div class="w-footer__top"><div><a class="w-footer__home" href="../../musicplayers/" title="MusicPlayers home"><span class="w-appicon"></span>MusicPlayers</a><p class="w-footer__tag">DIY Music Assistant speakers with a knob and a small display. For three ESP32-S3 boards.</p></div><div class="w-footer__col"><h4>MusicPlayers</h4><a href="../../musicplayers/">Overview</a><a href="../../musicplayers/install/">Install</a><a href="../../musicplayers/build/" aria-current="page">Build Guide</a><a href="../../musicplayers/support/">Support</a><a href="../../musicplayers/release-notes/">Release Notes</a><a href="../../musicplayers/privacy/">Privacy Policy</a><a href="../../musicplayers/licenses/">Licenses</a></div><div class="w-footer__col"><h4>Get MusicPlayers</h4><a href="../../musicplayers/install/">Install in the browser</a><a href="../../musicplayers/#boards">Download files</a><a href="../../musicplayers/release-notes/">All versions</a></div><div class="w-footer__col"><h4>3x2 Studio</h4><a href="../../">Studio home</a><a href="../../unfold/">Unfold</a><a href="../../encode/">Encode</a><a href="../../spinzero/">SpinZero</a><a href="https://ko-fi.com/3x2studio">Buy Me a Coffee</a><a href="mailto:hello3x2@outlook.de">Contact</a></div></div><div class="w-footer__copy">© 2026 3x2 Studio · K3NGitWork</div></div></footer>
+</body>
+</html>

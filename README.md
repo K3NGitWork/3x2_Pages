@@ -1,6 +1,6 @@
 # 3x2_Pages
 
-Public web pages for 3x2 Studio's apps, served with GitHub Pages.
+Public web pages for 3x2 Studio's apps and hardware, served with GitHub Pages.
 
 | Path | Page |
 | --- | --- |
@@ -20,6 +20,13 @@ Public web pages for 3x2 Studio's apps, served with GitHub Pages.
 | `/spinzero/release-notes/` | SpinZero release notes |
 | `/spinzero/privacy/` | SpinZero privacy policy |
 | `/spinzero/licenses/` | SpinZero's libraries and typefaces, and their licenses |
+| `/musicplayers/` | MusicPlayers overview and downloads (DIY hardware, three ESP32-S3 boards) |
+| `/musicplayers/install/` | Installs the firmware over USB from the browser, sets up the Wi-Fi |
+| `/musicplayers/build/` | MusicPlayers parts, wiring and breadboard drawings |
+| `/musicplayers/support/` | MusicPlayers support |
+| `/musicplayers/release-notes/` | MusicPlayers release notes |
+| `/musicplayers/privacy/` | MusicPlayers privacy policy |
+| `/musicplayers/licenses/` | MusicPlayers' libraries, their licenses and the GPL source download |
 
 Plain HTML and one stylesheet (`assets/style.css`, light and dark mode); no build step. The look
 follows the Unfold Web design system; Encode's pages add `class="theme-encode"` on `<html>`, which
@@ -46,3 +53,11 @@ Webmaster Tools. (A `robots.txt` only counts at the domain root, which a project
 **Encode:** `encode/release-notes/releases.json` and `tools/encode-release-notes.py` work like
 Unfold's, for Encode's pages only; `encode/appcast.xml` is its update feed. The DMG and the GPL
 source tarballs (x265, FFmpeg) are assets of the GitHub release `encode-<version>`.
+
+**MusicPlayers:** pages add `class="theme-musicplayers"` on `<html>`. Each version has a folder in
+`musicplayers/firmware/` with one full firmware (`.factory.bin`), one update file (`.ota.bin`) and one
+install manifest (`.json`) per board, plus the source zip the GPL asks for. The firmware has to be here and not
+only on a GitHub release, because the install page can't load files from another site. All three boards
+use the same chip, so the installer can't tell them apart: each needs its own button and manifest.
+`assets/esp-web-tools/` is ESP Web Tools 10.5.2 (Apache 2.0), copied unchanged. The screens in
+`musicplayers/img/` are rendered from the firmware's own display code.

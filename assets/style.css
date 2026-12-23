@@ -667,3 +667,107 @@ b, strong { font-weight: 600; }
   .theme-spinzero .w-faq__a { padding: 0 var(--space-20) var(--space-16); }
   .w-settings > div { grid-template-columns: 1fr; gap: var(--space-4); padding: 12px var(--space-20); }
 }
+
+/* ===== MusicPlayers (MusicPlayers Web 0.1.0) ===========================================
+   Additive only: everything below applies to pages with <html class="theme-musicplayers"> or to
+   classes no other page uses, so the other pages render exactly as before. The keymap and keycaps
+   are SpinZero's. */
+.theme-musicplayers {
+  --accent: #0a7a3f;
+  --accent-soft: rgba(10, 122, 63, 0.14);
+  --accent-wash: rgba(10, 122, 63, 0.10);
+  --on-accent: #ffffff;
+  --lens-label: #0a7a3f;
+  --screen-ground: #0e0e0e;
+  --screen-ink: #ededed;
+  --screen-line: #3a3a3a;
+  --key-blue: #5b7fff;
+  --key-orange: #ff5a00;
+  --key-green: #2fd47f;
+  --case: #e9e9ec;
+  --case-hi: #f7f7f9;
+  --case-lo: #c9c9ce;
+  --shadow-device: 0 24px 56px rgba(0, 0, 0, 0.22), 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  .theme-musicplayers {
+    --accent: #2fd47f;
+    --accent-soft: rgba(47, 212, 127, 0.16);
+    --accent-wash: rgba(47, 212, 127, 0.12);
+    --on-accent: #0e0e0e;
+    --lens-label: #f5f5f7;
+    --case: #232327;
+    --case-hi: #313137;
+    --case-lo: #121215;
+    --shadow-device: 0 24px 56px rgba(0, 0, 0, 0.7), 0 0 0 0.5px rgba(255, 255, 255, 0.10);
+  }
+}
+.theme-musicplayers .w-appicon, .w-appicon.w-appicon--musicplayers { background-image: url("musicplayers-icon.svg"); }
+.theme-musicplayers .w-art { background-image: url("musicplayers-art-light.svg"); }
+@media (prefers-color-scheme: dark) {
+  .theme-musicplayers .w-appicon, .w-appicon.w-appicon--musicplayers { background-image: url("musicplayers-icon.svg"); box-shadow: inset 0 0 0 1px var(--line); }
+  .theme-musicplayers .w-hero .w-appicon { box-shadow: inset 0 0 0 1px var(--line), var(--shadow-shot); }
+  .theme-musicplayers .w-art { background-image: url("musicplayers-art-dark.svg"); }
+}
+
+/* A drawn player: the display's real picture over a knob. Not a photo, and not the final case. */
+.w-hero__shots.w-hero__player { height: auto; display: flex; align-items: flex-end; justify-content: center; padding-bottom: var(--space-64); }
+.w-player { position: relative; margin: 0; width: 300px; padding: 30px 30px 34px; border-radius: 40px; background: linear-gradient(180deg, var(--case-hi), var(--case) 40%); box-shadow: 0 10px 0 var(--case-lo), var(--shadow-device); display: flex; flex-direction: column; align-items: center; gap: 30px; }
+.w-player__screen { display: block; width: 240px; height: 240px; border-radius: 4px; box-shadow: 0 0 0 7px #0b0b0d; }
+.w-player__knob { width: 92px; height: 92px; border-radius: 50%; background: radial-gradient(circle at 50% 30%, var(--case-hi), var(--case-lo)); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28), inset 0 0 0 1px var(--line); position: relative; }
+.w-player__knob::after { content: ""; position: absolute; left: 50%; top: 10px; width: 5px; height: 16px; margin-left: -2.5px; border-radius: 3px; background: var(--key-green); }
+
+/* The boards: one card each, with its own install button and files */
+.w-board { display: flex; flex-direction: column; align-items: flex-start; scroll-margin-top: 88px; }
+.w-board__name { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 var(--space-8); font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.3px; }
+.w-board > p { color: var(--text-secondary); font-size: 15px; line-height: 22px; }
+.w-board > p b { color: var(--text); }
+.w-board__facts { width: 100%; margin: 0 0 var(--space-20); }
+.w-board__facts > div { display: flex; justify-content: space-between; gap: var(--space-12); padding: 8px 0; border-top: 0.5px solid var(--line); font-size: 15px; line-height: 22px; }
+.w-board__facts dt { color: var(--text-secondary); }
+.w-board__facts dd { margin: 0; text-align: right; }
+.w-board > .w-btn, .w-board > esp-web-install-button { margin-top: auto; }
+.w-board > .w-btn, .w-board .w-btn { width: 100%; padding: 0 16px; }
+.w-board > esp-web-install-button { display: block; width: 100%; }
+.w-board .w-board__no { margin: 0; }
+.w-board > .w-board__files { display: flex; flex-wrap: wrap; gap: 4px var(--space-20); margin: var(--space-16) 0 0; }
+
+/* The display's screens, 240 x 240 */
+.w-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-32) var(--space-24); }
+.w-tiles figure { margin: 0; }
+.w-tile__img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.w-tiles figcaption { margin-top: var(--space-12); font-size: 15px; line-height: 22px; color: var(--text-secondary); }
+.w-tiles figcaption b { color: var(--text); }
+.theme-musicplayers .w-keymap { grid-template-columns: repeat(2, 1fr); }
+.theme-musicplayers .w-keycap { white-space: nowrap; font-family: var(--font-sans); }
+
+/* Tables and drawings in the Build Guide */
+.w-tablewrap { overflow-x: auto; background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.w-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px; }
+.w-table th, .w-table td { text-align: left; padding: 12px var(--space-24); vertical-align: top; }
+.w-table th { font-weight: 600; }
+.w-table td:not(:first-child), .w-table th:not(:first-child) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.w-table tbody tr { border-top: 0.5px solid var(--line); }
+.w-drawing { max-width: 960px; background: #ffffff; border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-16); }
+.w-section[id] { scroll-margin-top: 24px; }
+
+/* The install window (ESP Web Tools) follows the page's accent */
+.theme-musicplayers { --md-sys-color-primary: var(--accent); --md-sys-color-on-primary: var(--on-accent); --esp-tools-button-color: var(--accent); }
+
+/* Studio home: apps and hardware */
+.w-studio { margin-top: var(--space-32); }
+.w-studio .w-h2 { margin-bottom: var(--space-16); }
+
+@media (max-width: 1100px) {
+  .w-features.w-boards { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .w-tiles { grid-template-columns: 1fr 1fr; gap: var(--space-24) var(--space-16); }
+  .theme-musicplayers .w-keymap { grid-template-columns: 1fr; }
+  .w-hero__shots.w-hero__player { padding-bottom: var(--space-48); }
+  .w-player { width: 230px; padding: 22px 22px 26px; gap: 22px; border-radius: 32px; }
+  .w-player__screen { width: 186px; height: 186px; box-shadow: 0 0 0 5px #0b0b0d; }
+  .w-player__knob { width: 72px; height: 72px; }
+  .w-table th, .w-table td { padding: 10px var(--space-16); }
+  .w-drawing { padding: var(--space-8); }
+}

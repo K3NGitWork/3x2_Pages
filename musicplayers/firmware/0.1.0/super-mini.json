@@ -1,0 +1,8 @@
+{
+  "name": "MusicPlayers",
+  "version": "0.1.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    { "chipFamily": "ESP32-S3", "parts": [{ "path": "musicplayers-0.1.0-super-mini.factory.bin", "offset": 0 }] }
+  ]
+}
