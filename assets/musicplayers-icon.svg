@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" fill="#0E0E0E"/>
-<path d="M78 150V46c0-9 22-16 50-16s50 7 50 16v104" fill="#EDEDED" fill-opacity=".12" stroke="#EDEDED" stroke-width="6"/>
-<path d="M78 46c0 9 22 16 50 16s50-7 50-16" stroke="#EDEDED" stroke-width="6"/>
-<rect x="28" y="150" width="200" height="72" rx="14" fill="#0E0E0E" stroke="#EDEDED" stroke-width="6"/>
-<g fill="#EDEDED"><circle cx="51" cy="170" r="4.5"/><circle cx="67" cy="170" r="4.5"/><circle cx="83" cy="170" r="4.5"/><circle cx="51" cy="186" r="4.5"/><circle cx="67" cy="186" r="4.5"/><circle cx="83" cy="186" r="4.5"/><circle cx="51" cy="202" r="4.5"/><circle cx="67" cy="202" r="4.5"/><circle cx="83" cy="202" r="4.5"/></g>
-<rect x="107" y="164" width="44" height="44" rx="4" fill="#2FD47F"/>
-<circle cx="192" cy="186" r="19" fill="#FF5A00"/>
+<g stroke="#2FD47F" stroke-width="8"><circle cx="128" cy="128" r="62"/><circle cx="128" cy="128" r="84" stroke-opacity=".55"/><circle cx="128" cy="128" r="106" stroke-opacity=".25"/></g>
+<rect x="101" y="85" width="54" height="86" rx="10" fill="#EDEDED"/>
+<circle cx="128" cy="105" r="7.5" fill="#0E0E0E"/>
+<circle cx="128" cy="140" r="18" fill="#0E0E0E"/>
+<circle cx="128" cy="140" r="7" fill="#2FD47F"/>
 </svg>
