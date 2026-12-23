@@ -711,6 +711,12 @@ b, strong { font-weight: 600; }
 .w-player img { display: block; width: 100%; height: auto; }
 .theme-musicplayers .w-hero .w-art { left: calc(50% + 272px); right: auto; bottom: -130px; transform: translateX(-50%); }
 
+/* The disclaimer card and footer line */
+.theme-musicplayers #disclaimer { scroll-margin-top: 88px; }
+.theme-musicplayers #disclaimer .w-badge { background: rgba(255, 90, 0, 0.16); color: var(--key-orange); }
+.theme-musicplayers .w-callout p + p { margin-top: var(--space-12); }
+.theme-musicplayers .w-footer__copy { line-height: 20px; }
+
 /* The boards: one card each, with its own install button and files */
 .w-board { display: flex; flex-direction: column; align-items: flex-start; scroll-margin-top: 88px; }
 .w-board__name { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 var(--space-8); font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.3px; }
