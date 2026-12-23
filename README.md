@@ -60,4 +60,5 @@ install manifest (`.json`) per board, plus the source zip the GPL asks for. The 
 only on a GitHub release, because the install page can't load files from another site. All three boards
 use the same chip, so the installer can't tell them apart: each needs its own button and manifest.
 `assets/esp-web-tools/` is ESP Web Tools 10.5.2 (Apache 2.0), copied unchanged. The screens in
-`musicplayers/img/` are rendered from the firmware's own display code.
+`musicplayers/img/` are rendered from the firmware's own display code, and `player-light.webp` and
+`player-dark.webp` are drawn from the 3D model of the case.

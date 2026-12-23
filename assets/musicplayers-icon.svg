@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" fill="#0E0E0E"/>
-<rect x="66" y="34" width="124" height="188" rx="20" stroke="#EDEDED" stroke-width="6"/>
-<rect x="84" y="52" width="88" height="88" rx="4" fill="#2FD47F"/>
-<path d="M84 112h88v16h-88z" fill="#0E0E0E"/>
-<path d="M92 120h44" stroke="#EDEDED" stroke-width="5" stroke-linecap="round"/>
-<circle cx="128" cy="181" r="23" stroke="#EDEDED" stroke-width="6"/>
-<path d="M128 166v8" stroke="#2FD47F" stroke-width="6" stroke-linecap="round"/>
+<path d="M78 150V46c0-9 22-16 50-16s50 7 50 16v104" fill="#EDEDED" fill-opacity=".12" stroke="#EDEDED" stroke-width="6"/>
+<path d="M78 46c0 9 22 16 50 16s50-7 50-16" stroke="#EDEDED" stroke-width="6"/>
+<rect x="28" y="150" width="200" height="72" rx="14" fill="#0E0E0E" stroke="#EDEDED" stroke-width="6"/>
+<g fill="#EDEDED"><circle cx="51" cy="170" r="4.5"/><circle cx="67" cy="170" r="4.5"/><circle cx="83" cy="170" r="4.5"/><circle cx="51" cy="186" r="4.5"/><circle cx="67" cy="186" r="4.5"/><circle cx="83" cy="186" r="4.5"/><circle cx="51" cy="202" r="4.5"/><circle cx="67" cy="202" r="4.5"/><circle cx="83" cy="202" r="4.5"/></g>
+<rect x="107" y="164" width="44" height="44" rx="4" fill="#2FD47F"/>
+<circle cx="192" cy="186" r="19" fill="#FF5A00"/>
 </svg>
