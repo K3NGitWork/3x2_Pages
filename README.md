@@ -20,6 +20,11 @@ Public web pages for 3x2 Studio's apps and hardware, served with GitHub Pages.
 | `/spinzero/release-notes/` | SpinZero release notes |
 | `/spinzero/privacy/` | SpinZero privacy policy |
 | `/spinzero/licenses/` | SpinZero's libraries and typefaces, and their licenses |
+| `/spinpi/` | SpinPi overview (Raspberry Pi 2B with the 7-inch touchscreen) |
+| `/spinpi/support/` | SpinPi install, updates, settings (`config.yaml`) and FAQ |
+| `/spinpi/release-notes/` | SpinPi release notes |
+| `/spinpi/privacy/` | SpinPi privacy policy |
+| `/spinpi/licenses/` | The software and typefaces SpinPi uses, and their licenses |
 | `/musicplayers/` | MusicPlayers overview and downloads (DIY hardware, three ESP32-S3 boards) |
 | `/musicplayers/install/` | Installs the firmware over USB from the browser, sets up the Wi-Fi |
 | `/musicplayers/build/` | MusicPlayers parts, wiring and breadboard drawings |
@@ -53,6 +58,10 @@ Webmaster Tools. (A `robots.txt` only counts at the domain root, which a project
 **Encode:** `encode/release-notes/releases.json` and `tools/encode-release-notes.py` work like
 Unfold's, for Encode's pages only; `encode/appcast.xml` is its update feed. The DMG and the GPL
 source tarballs (x265, FFmpeg) are assets of the GitHub release `encode-<version>`.
+
+**SpinPi:** pages use `class="theme-spinzero theme-spinpi"` on `<html>`: SpinZero's look with SpinPi's icon and the 7-inch touchscreen.
+The 800 × 480 screenshots in `spinpi/img/` come from the app itself: `python tools/shots.py OUT` in the SpinPi repo. The repo is private,
+so the pages link no download; add it on the overview, in Support › Install and in the release notes once there is one.
 
 **MusicPlayers:** pages add `class="theme-musicplayers"` on `<html>`. Each version has a folder in
 `musicplayers/firmware/` with one full firmware (`.factory.bin`), one update file (`.ota.bin`) and one

@@ -770,3 +770,17 @@ b, strong { font-weight: 600; }
   .w-table th, .w-table td { padding: 10px var(--space-16); }
   .w-drawing { padding: var(--space-8); }
 }
+
+/* ===== SpinPi ==========================================================================
+   Additive only. SpinPi's pages use <html class="theme-spinzero theme-spinpi">: SpinZero's colors, record and FAQ,
+   with SpinPi's icon, its 800 x 480 screenshots and the 7-inch touchscreen. */
+.theme-spinpi .w-appicon, .w-appicon.w-appicon--spinpi { background-image: url("spinpi-icon.svg"); }
+@media (prefers-color-scheme: dark) {
+  .theme-spinpi .w-appicon, .w-appicon.w-appicon--spinpi { background-image: url("spinpi-icon.svg"); box-shadow: inset 0 0 0 1px var(--line); }
+  .theme-spinpi .w-hero .w-appicon { box-shadow: inset 0 0 0 1px var(--line), var(--shadow-shot); }
+}
+.theme-spinpi .w-screen, .theme-spinpi .w-screens .w-screen { width: 100%; height: auto; aspect-ratio: 800 / 480; }
+.theme-spinpi .w-screen__img { image-rendering: auto; }
+/* The Raspberry Pi Touch Display: 194 x 110 mm of black glass around a 155 x 93 mm picture */
+.w-touch { width: 100%; max-width: 600px; margin: 0; padding: 4.4% 10%; border-radius: 14px; background: linear-gradient(160deg, #1b1b1e, #060607 45%); box-shadow: var(--shadow-device), inset 0 0 0 1px rgba(255, 255, 255, 0.10); }
+.theme-spinpi .w-touch .w-screen { border-radius: 0; }
